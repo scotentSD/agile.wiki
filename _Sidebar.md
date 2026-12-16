@@ -1,0 +1,1 @@
+Scotent definitions library
